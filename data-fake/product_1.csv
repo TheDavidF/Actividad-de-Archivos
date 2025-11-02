@@ -1,0 +1,7 @@
+
+id,name,category,price,stock
+P001,Laptop Dell XPS 15,Electronics,1299.99,15
+P002,iPhone 14 Pro,Electronics,999.99,25
+P003,Samsung Galaxy S23,Electronics,899.99,30
+P004,Sony WH-1000XM5,Audio,349.99,50
+P005,Apple AirPods Pro,Audio,249.99,100

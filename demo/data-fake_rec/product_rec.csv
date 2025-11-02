@@ -1,0 +1,12 @@
+id,name,category,price,stock
+P001,Laptop Dell XPS 15,Electronics,1299.99,15
+P002,iPhone 14 Pro,Electronics,999.99,25
+P003,Samsung Galaxy S23,Electronics,899.99,30
+P004,Sony WH-1000XM5,Audio,349.99,50
+P005,Apple AirPods Pro,Audio,249.99,100
+P006,MacBook Pro 16,Electronics,2499.99,10
+P007,iPad Air,Electronics,599.99,40
+P008,Logitech MX Master 3,Accessories,99.99,75
+P009,Dell Monitor 27,Accessories,299.99,20
+P010,Mechanical Keyboard,Accessories,159.99,35
+P011,Gaming Mouse,Accessories,79.99,60
